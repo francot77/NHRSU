@@ -1,0 +1,20 @@
+# Rust build output
+/target/
+
+# IDE and editor files
+.idea/
+.vscode/
+.vs/
+*.user
+*.suo
+
+# Local runtime files
+*.log
+config.json
+
+# Generated updater metadata
+.nhracing-managed.json
+
+# Windows shell artifacts
+Thumbs.db
+Desktop.ini
